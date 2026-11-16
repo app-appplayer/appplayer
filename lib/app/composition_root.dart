@@ -6,6 +6,7 @@ import 'package:flutter_mcp_ui_runtime/flutter_mcp_ui_runtime.dart'
 import 'package:connectivity_plus/connectivity_plus.dart';
 
 import '../adapters/io_capability.dart';
+import 'debug_mcp_gate.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:path_provider/path_provider.dart';
@@ -159,10 +160,11 @@ class CompositionRoot {
           stackTrace: record.stackTrace,
         ));
       },
-      // Debug MCP (opt-in, settings-gated). The person turns it on in Settings;
-      // core binds it on every native platform. Port 7931 keeps Standard
-      // clear of Pro's 7930 when both run on one machine.
-      enableDebugMcp: settings.debugMcpEnabled,
+      // Debug MCP: always in a debug build; in a release build only on desktop
+      // and only when the person turned it on (FR-SET-007). Core binds on
+      // every native platform, so the gate lives here. Port 7931 keeps
+      // Standard clear of Pro's 7930 when both run on one machine.
+      enableDebugMcp: debugMcpOpens(settingOn: settings.debugMcpEnabled),
       debugMcpPort: 7931,
     );
 

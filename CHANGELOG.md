@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+- **Debug MCP is a desktop setting (FR-SET-007).** A release build on iOS or
+  Android no longer offers the switch and never opens the endpoint, whatever
+  an earlier build stored. Debug builds open it on every native platform;
+  desktop release builds open it only when the switch is on.
+
 ## 0.1.7 — 2026-11-11 — the store builds, and the published package set
 
 Everything the store builds of 0.1.6 (builds 1–12) carried, and the dependency
