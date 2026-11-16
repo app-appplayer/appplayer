@@ -1,11 +1,11 @@
 import 'package:appplayer_core/appplayer_core.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../adapters/secure_credential_vault.dart';
 import '../../adapters/shared_prefs_server_storage.dart';
 import '../../app/app_settings.dart';
-import '../../app/debug_mcp_gate.dart';
 import '../../l10n/app_strings.dart';
 
 /// MOD-UI-005 — global app settings: theme, locale, log level, data reset.
@@ -258,9 +258,10 @@ class SettingsScreenState extends State<SettingsScreen> {
   }
 }
 
-/// The Debug MCP switch is a desktop setting (FR-SET-007) — a phone never
-/// offers it in a release build.
-bool get _isDesktop => debugMcpSettingOffered();
+/// True on every native platform where the Debug MCP endpoint can bind
+/// (desktop AND mobile — reach a mobile endpoint via adb forward / iOS-sim
+/// loopback). Only web is excluded (no dart:io HttpServer).
+bool get _isDesktop => !kIsWeb;
 
 /// The view modes the setting offers, as before.
 const List<ViewMode> _offeredViewModes = <ViewMode>[

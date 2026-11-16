@@ -383,8 +383,7 @@ void main() {
       ));
       await _settle(tester);
 
-      // Toggle the Debug MCP developer switch (desktop-only — this test runs
-      // as macOS).
+      // Toggle the Debug MCP developer switch.
       final debugMcpSwitch = find.byKey(const Key('settings.debug_mcp'));
       await tester.ensureVisible(debugMcpSwitch);
       await _settle(tester, steps: 2);
@@ -412,9 +411,11 @@ void main() {
       final app = tester.widget<MaterialApp>(find.byType(MaterialApp));
       expect(app.themeMode, ThemeMode.dark);
       expect(ctx2.settings.debugMcpEnabled, isTrue);
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+    });
 
-    testWidgets('a phone offers no Debug MCP switch', (tester) async {
+    // Standard is the open-source demo app: the person turns Debug MCP on
+    // themselves, phones included (decision 2026-10-14).
+    testWidgets('a phone offers the Debug MCP switch', (tester) async {
       final ctx = await _buildCtx(
         core: MockCore(),
         prefsValues: <String, Object>{'settings.onboarding_completed': true},
@@ -424,13 +425,10 @@ void main() {
       await tester.tap(find.byKey(const Key('home.settings')));
       await _settle(tester);
 
-      // The row just above the developer section is on screen, so an absent
-      // switch is absent, not merely scrolled away.
-      final resetAll = find.byKey(const Key('settings.reset_all'));
-      await tester.ensureVisible(resetAll);
+      final debugMcpSwitch = find.byKey(const Key('settings.debug_mcp'));
+      await tester.ensureVisible(debugMcpSwitch);
       await _settle(tester, steps: 2);
-      expect(resetAll, findsOneWidget);
-      expect(find.byKey(const Key('settings.debug_mcp')), findsNothing);
+      expect(debugMcpSwitch, findsOneWidget);
     },
         variant: const TargetPlatformVariant(
             <TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS}));
