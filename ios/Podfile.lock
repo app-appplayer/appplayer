@@ -31,7 +31,7 @@ EXTERNAL SOURCES:
 SPEC CHECKSUMS:
   appplayer_core: 178bc51af8a43d8a03a58f454f8a986b23fa2ac6
   device_info_plus: 71ffc6ab7634ade6267c7a93088ed7e4f74e5896
-  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   flutter_js: 867813c1830e1d9b2c5d547cdb6f61801e2f2145
   flutter_secure_storage: 1ed9476fba7e7a782b22888f956cce43e2c62f13
 
