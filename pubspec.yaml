@@ -12,13 +12,13 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  appplayer_core: ^0.6.0
+  appplayer_core: ^0.7.0
 
   # UI DSL runtime capability types (§6.13) + the platform powers behind
   # them. Vendored rather than path-consumed (lib/adapters/host_media/):
   # this tier ships from a public repository and a path dep reaching
   # outside it would not resolve for whoever checks that repo out.
-  flutter_mcp_ui_runtime: ^0.8.9
+  flutter_mcp_ui_runtime: ^0.9.1
   just_audio: ^0.10.6
   video_player: ^2.13.0
   webview_flutter: ^4.14.1
@@ -66,7 +66,7 @@ dependencies:
   # appplayer_core; it is direct here because the BLE entry API
   # (lib/adapters/ble_extension.dart) names KernelClientConnection.
   mcp_client: ^3.0.2
-  brain_kernel: ^0.4.2
+  brain_kernel: ^0.4.3
   universal_ble: ^2.1.0
 
 dev_dependencies:
@@ -77,7 +77,7 @@ dev_dependencies:
   # dependency above, and declaring it twice is the same package with two
   # constraints to keep in step — the analyzer flags it, and the day they
   # drift the tests resolve a different runtime than the app does.
-  flutter_mcp_ui_core: ^0.6.13
+  flutter_mcp_ui_core: ^0.7.1
   # Test-only: the widget screen matrix reads the spec's widget registry to
   # enumerate every declared widget and its examples, so the suite cannot
   # quietly cover less than the spec declares.

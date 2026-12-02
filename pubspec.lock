@@ -45,10 +45,10 @@ packages:
     dependency: "direct main"
     description:
       name: appplayer_core
-      sha256: "523076153b4450c0d6ebf2445d3babe6378c5ff0b1f616b70412db0372439e85"
+      sha256: "077207f951cba07637a8cf65a258dc9c1e33a37b8c858f3b04802a7c510bc6fd"
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.0"
+    version: "0.7.0"
   archive:
     dependency: transitive
     description:
@@ -101,10 +101,10 @@ packages:
     dependency: "direct main"
     description:
       name: brain_kernel
-      sha256: ec599d3145c47c034425f71056923dbb25ac8a10118be800010c543658ccf076
+      sha256: "55743d2fdc1052376ed04f86b4079e46afeaca0cf3ec85b446fcd0870ffad017"
       url: "https://pub.dev"
     source: hosted
-    version: "0.4.2"
+    version: "0.4.3"
   characters:
     dependency: transitive
     description:
@@ -293,10 +293,10 @@ packages:
     dependency: transitive
     description:
       name: flowbrain_core
-      sha256: "6b2681eb340ad74de2e43230f67af4770a8880f68972507965ac3a22b874e290"
+      sha256: "70b08eaf624e50f6164a21ecf93587875d494e06953b42202c8fb88e97b75595"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.0"
+    version: "0.2.1"
   flutter:
     dependency: "direct main"
     description: flutter
@@ -327,18 +327,18 @@ packages:
     dependency: "direct dev"
     description:
       name: flutter_mcp_ui_core
-      sha256: "6eb52046de7871da5d827dda0e3b43413842d7f3fbaa5449eac443988dd9fe6a"
+      sha256: "8920dc3e1304761cbef616b635844c8d68c2e9d2c5d9eb75b3efc935fcf8a1da"
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.13"
+    version: "0.7.1"
   flutter_mcp_ui_runtime:
     dependency: "direct main"
     description:
       name: flutter_mcp_ui_runtime
-      sha256: "278b76c57eb68e30761c5005f89c6d7d29afc5c0b278117926601575cfbfc6dc"
+      sha256: b10135c38a60f334b427b718772bdf1c284d46be25a885f71df7a29d475d34db
       url: "https://pub.dev"
     source: hosted
-    version: "0.8.9"
+    version: "0.9.1"
   flutter_plugin_android_lifecycle:
     dependency: transitive
     description:
