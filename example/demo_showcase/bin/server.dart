@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
@@ -15,7 +14,6 @@ import '../lib/pages/realtime_page.dart';
 import '../lib/pages/dialog_page.dart';
 import '../lib/pages/form_page.dart';
 import '../lib/pages/interactive_page.dart';
-import '../lib/pages/dashboard_page.dart';
 import '../lib/pages/scroll_page.dart';
 import '../lib/pages/navigation_page.dart';
 import '../lib/pages/charts_page.dart';

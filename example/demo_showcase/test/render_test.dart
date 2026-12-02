@@ -1,12 +1,21 @@
 import 'dart:convert';
 import 'dart:io';
 
-/// Starts the demo_ui server, reads every page via MCP protocol,
-/// then feeds each page JSON to a minimal rendering check.
-void main() async {
+import 'package:test/test.dart';
+
+/// Starts the showcase server from source, reads every page over MCP stdio,
+/// and checks that each page uses only known widget types.
+void main() {
+  test('every page the showcase serves uses known widget types', () async {
+    final failures = await _readAndCheckPages();
+    expect(failures, isEmpty);
+  }, timeout: const Timeout(Duration(minutes: 2)));
+}
+
+Future<List<String>> _readAndCheckPages() async {
   final server = await Process.start(
-    './server',
-    [],
+    Platform.resolvedExecutable,
+    ['run', 'bin/server.dart'],
     workingDirectory: Directory.current.path,
   );
 
@@ -54,22 +63,15 @@ void main() async {
   final appResp = await request('resources/read', {'uri': 'ui://app'});
   final appText = appResp?['result']?['contents']?[0]?['text'] as String?;
   if (appText == null) {
-    stderr.writeln('FAIL: Could not read ui://app');
     server.kill();
-    exit(1);
+    return ['ui://app: could not be read'];
   }
 
   final appDef = jsonDecode(appText) as Map<String, dynamic>;
   final routes = appDef['routes'] as Map<String, dynamic>? ?? {};
 
-  stderr.writeln('=== App: ${appDef['title']} ===');
-  stderr.writeln('Routes: ${routes.keys.join(', ')}');
-  stderr.writeln('Navigation: ${(appDef['navigation'] as Map?)?['type']}');
-  stderr.writeln('');
-
-  int pass = 0;
-  int fail = 0;
   final failures = <String>[];
+  if (routes.isEmpty) failures.add('ui://app: no routes');
 
   // Read and validate each page
   for (final entry in routes.entries) {
@@ -80,8 +82,7 @@ void main() async {
     final pageText = pageResp?['result']?['contents']?[0]?['text'] as String?;
 
     if (pageText == null) {
-      fail++;
-      failures.add('$route ($uri): FAIL — no content returned');
+      failures.add('$route ($uri): no content returned');
       continue;
     }
 
@@ -90,43 +91,26 @@ void main() async {
       final content = pageDef['content'] as Map<String, dynamic>?;
 
       if (content == null) {
-        fail++;
-        failures.add('$route: FAIL — no content field');
+        failures.add('$route: no content field');
         continue;
+      }
+      if (_countWidgets(content) == 0) {
+        failures.add('$route: no widgets');
       }
 
       // Recursively check all widget types
       final issues = <String>[];
       _validateWidget(content, route, issues);
-
-      if (issues.isEmpty) {
-        pass++;
-        stderr.writeln('PASS: $route — ${_countWidgets(content)} widgets');
-      } else {
-        fail++;
-        for (final issue in issues) {
-          failures.add('$route: $issue');
-        }
-        stderr.writeln('FAIL: $route — ${issues.length} issue(s)');
+      for (final issue in issues) {
+        failures.add('$route: $issue');
       }
     } catch (e) {
-      fail++;
-      failures.add('$route: FAIL — parse error: $e');
-    }
-  }
-
-  stderr.writeln('');
-  stderr.writeln('=== Results: $pass pass, $fail fail ===');
-  if (failures.isNotEmpty) {
-    stderr.writeln('');
-    stderr.writeln('Failures:');
-    for (final f in failures) {
-      stderr.writeln('  - $f');
+      failures.add('$route: parse error: $e');
     }
   }
 
   server.kill();
-  exit(fail > 0 ? 1 : 0);
+  return failures;
 }
 
 /// Known valid widget types from the runtime's default_widgets.dart

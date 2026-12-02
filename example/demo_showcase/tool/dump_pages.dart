@@ -1,12 +1,14 @@
 import 'dart:convert';
 import 'dart:io';
 
-/// Dumps each page JSON from the server to test/fixtures/ for rendering tests.
+/// Dumps each page JSON from the server to test/fixtures/.
+/// Run from the package root: `dart run tool/dump_pages.dart`.
 void main() async {
   final fixtureDir = Directory('test/fixtures');
   if (!fixtureDir.existsSync()) fixtureDir.createSync(recursive: true);
 
-  final server = await Process.start('./server', []);
+  final server = await Process.start(
+      Platform.resolvedExecutable, ['run', 'bin/server.dart']);
   server.stderr.transform(utf8.decoder).listen((_) {});
 
   final responses = <int, Map<String, dynamic>>{};
