@@ -46,18 +46,18 @@ dependencies:
   collection: ^1.19.0
   # Desktop io capability (process + device adapters). dart:io-based, kept out
   # of web builds via the conditional import in lib/adapters/io_capability.dart.
-  mcp_bundle: ^0.4.15
-  mcp_io: ^0.2.2
+  mcp_bundle: ^0.4.16
+  mcp_io: ^0.2.3
   # io drivers — the wiring in lib/adapters/io_drivers/ is vendored; these
   # are the real published driver packages it imports. process is desktop
   # boot; modbus/mqtt/http/scpi
   # are network (mobile + desktop). dart:io-based — excluded from web by the
   # conditional import in io_capability.dart.
-  mcp_io_process: ^0.1.1
-  mcp_io_modbus: ^0.2.1
-  mcp_io_mqtt: ^0.2.1
-  mcp_io_http: ^0.2.1
-  mcp_io_scpi: ^0.2.1
+  mcp_io_process: ^0.1.2
+  mcp_io_modbus: ^0.2.2
+  mcp_io_mqtt: ^0.2.2
+  mcp_io_http: ^0.2.2
+  mcp_io_scpi: ^0.2.2
   # BLE extension transport — the wiring in lib/adapters/ble_transport/ is
   # vendored; these are the real published packages it imports.
   # universal_ble covers all six Flutter targets
@@ -65,7 +65,7 @@ dependencies:
   # is required. brain_kernel is already in the app's graph via
   # appplayer_core; it is direct here because the BLE entry API
   # (lib/adapters/ble_extension.dart) names KernelClientConnection.
-  mcp_client: ^3.0.0
+  mcp_client: ^3.0.2
   brain_kernel: ^0.4.2
   universal_ble: ^2.1.0
 

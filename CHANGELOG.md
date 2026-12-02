@@ -1,5 +1,13 @@
 ## [Unreleased]
 
+- **Flutter 3.50.1** (Dart 3.14). The macOS universal release build works
+  again on Xcode 27.
+- **Dependencies:** `appplayer_core` `^0.6.0` (a server app opens from
+  `ui://app` only), `brain_kernel` `^0.4.2`, `pdfrx` `^2.4.8`, `mcp_bundle`
+  `^0.4.16` (a whole number in an expression stays a whole number: `42 + 1`
+  shows `43`, not `43.0`), `mcp_client` `^3.0.2`, `mcp_io` `^0.2.3` and the
+  io drivers at their latest releases.
+
 ## 0.1.7 — 2026-11-11 — the store builds, and the published package set
 
 Everything the store builds of 0.1.6 (builds 1–12) carried, and the dependency

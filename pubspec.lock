@@ -665,10 +665,10 @@ packages:
     dependency: "direct main"
     description:
       name: mcp_bundle
-      sha256: "2befabe5bedffa6c2837833fa09727f42f9a1669f4eee3c9593642dc908a406f"
+      sha256: c310e150e3d350ad18c66dc729242ea3ea97cb62e55f7ff28465200851ed6a77
       url: "https://pub.dev"
     source: hosted
-    version: "0.4.15"
+    version: "0.4.16"
   mcp_client:
     dependency: "direct main"
     description:
@@ -681,106 +681,106 @@ packages:
     dependency: transitive
     description:
       name: mcp_fact_graph
-      sha256: a75a9bbd3497b9ad8616f3055f011159759367012512f43a39abbf8cd699d440
+      sha256: "79f3be81a03593cc978452dc3390ee2445446d9ebfac3fb4d03e75b916bc1d10"
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.1"
+    version: "0.3.2"
   mcp_ingest:
     dependency: transitive
     description:
       name: mcp_ingest
-      sha256: a89611a4680ce9b23b7df5e2935e4093d3cc9102733a11cca12878764ac54659
+      sha256: "350a7ce9dc2e7bbf609587d8ba06ba8ccf78b11cfc73cd32c4c5d04301638edd"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.0"
+    version: "0.2.1"
   mcp_io:
     dependency: "direct main"
     description:
       name: mcp_io
-      sha256: "8e65597492e76fce9dee53466270183a94c5cbceeabe546ce27c934d07fd8cfa"
+      sha256: "32690de2091d666fa20ffe13258cbba066c224f079225243a2d5f62d61cf80e2"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.2"
+    version: "0.2.3"
   mcp_io_http:
     dependency: "direct main"
     description:
       name: mcp_io_http
-      sha256: "2379af32bfde534c0ef07aa677ced72b078d9a800bf4096f8b364766efc87dd6"
+      sha256: c95b3a1d533d9d95ac4c2f8130bb900f10b88b8543b1031cfa9edfc8c57b9cff
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   mcp_io_modbus:
     dependency: "direct main"
     description:
       name: mcp_io_modbus
-      sha256: "29675b82387fdd442651a8678315af4cef54c139871cae40c3314c324d253cae"
+      sha256: a57e08e365e70665915fc406766ab7d337fb74da2f455ce65ab3f5b86f6834ae
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   mcp_io_mqtt:
     dependency: "direct main"
     description:
       name: mcp_io_mqtt
-      sha256: "48ba7c6c7a97caedb61fe4a8fb74b169451b1cee7742d0065a46f241efb6f70b"
+      sha256: "635ee85cee518ba6624564bf27be6c8b0c7fc19b7c4f98be4560a1cbf0123d74"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   mcp_io_process:
     dependency: "direct main"
     description:
       name: mcp_io_process
-      sha256: "7f3294dbba063b4aa71f50a3b4bc4e84f89d1dea37861ef52c6f1787e56307b5"
+      sha256: "21355f56b58fe533a4cf5178c6e77b81eeae1d8f171cad8253881b5c6d005c5c"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.1"
+    version: "0.1.2"
   mcp_io_scpi:
     dependency: "direct main"
     description:
       name: mcp_io_scpi
-      sha256: "6f888358105d0ef08ae8d6bf9786fc34139055e7f90b5f69b20c8aafa11cccda"
+      sha256: f54bff7043552479575d5edb3ca7ae9bbf6f7fffb52154deb79114bc87c67914
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   mcp_knowledge:
     dependency: transitive
     description:
       name: mcp_knowledge
-      sha256: c8002bcb5220e9241611a559e9b6a97a5f8521151dad41b25204ba6b5d8bf381
+      sha256: bf72d672211dfaeb1c50d55ecbb750a34a62d6025134448fd57ff61e597f9c1f
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.0"
+    version: "0.3.1"
   mcp_knowledge_ops:
     dependency: transitive
     description:
       name: mcp_knowledge_ops
-      sha256: "94d7b95361960f76da144c6b4b9e000fd4aa79ef5d93f6d2eda731d8f240cb69"
+      sha256: e353fe912a6a8825b2bf01dab76264c9cc1c6e23ec77305b4041c0466285a1a3
       url: "https://pub.dev"
     source: hosted
-    version: "0.4.0"
+    version: "0.4.1"
   mcp_llm:
     dependency: transitive
     description:
       name: mcp_llm
-      sha256: ac0bb774684f98022991b758458f61a9c11c3805917f902afe8c407622c15e03
+      sha256: "6791e51dbfa34aa09d81935a4bdacfa04852dcd56eb75919f507f725c8b6bdb0"
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.3"
+    version: "3.0.4"
   mcp_philosophy:
     dependency: transitive
     description:
       name: mcp_philosophy
-      sha256: "09d424d1debd53b6e66c0ce18f317454874268e9454ec09141c229f1a805d760"
+      sha256: "46fb65bcfddba63ec498500354d63538affefcdb50c5c82fed3b067f72494654"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.7"
+    version: "0.1.8"
   mcp_profile:
     dependency: transitive
     description:
       name: mcp_profile
-      sha256: "5680299bbe84fbdc65649b8bda0ac655764dc5f89a72911d2f2f336d517fcc5d"
+      sha256: d1f5db2ad3e818cd6e85242ec1f82a04cf80958373e18e8036b183c972e589f0
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.2.2"
   mcp_server:
     dependency: "direct dev"
     description:
@@ -793,10 +793,10 @@ packages:
     dependency: transitive
     description:
       name: mcp_skill
-      sha256: "6220af13ab9bbe171f6ac2975ef0db148646ed7b711a2ad4c8323aae9f22ff80"
+      sha256: "5a3a5ec82e22e737d807a4c1e1d5fd49ad3298acf3d2d83541a83259e1164d6e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.1"
+    version: "0.3.2"
   meta:
     dependency: transitive
     description:
