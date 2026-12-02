@@ -1,4 +1,4 @@
-## [Unreleased]
+## 0.1.8 (14) — 2026-12-02 — Flutter 3.50.1 and the latest packages
 
 - **Flutter 3.50.1** (Dart 3.14). The macOS universal release build works
   again on Xcode 27.
