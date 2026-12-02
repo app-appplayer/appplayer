@@ -45,10 +45,10 @@ packages:
     dependency: "direct main"
     description:
       name: appplayer_core
-      sha256: "077207f951cba07637a8cf65a258dc9c1e33a37b8c858f3b04802a7c510bc6fd"
+      sha256: "12eb19d9d346665b9d8744d42e6c5a6a66fb271e96920b62e46499bc5b95713a"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.0"
+    version: "0.7.1"
   archive:
     dependency: transitive
     description:
