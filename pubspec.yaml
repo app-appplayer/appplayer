@@ -23,7 +23,9 @@ dependencies:
   video_player: ^2.13.0
   webview_flutter: ^4.14.1
   lottie: ^3.3.0
-  pdfrx: ^1.0.0
+  # The 2.x line resolves on Flutter 3.41 and later, each SDK picking a
+  # release that compiles on it.
+  pdfrx: ^2.4.8
 
   # Platform source for the network-regain signal the core binds
   # (`bindOnlineChanges`) — no recipe needed: the edge logic is in the core.
@@ -64,7 +66,7 @@ dependencies:
   # appplayer_core; it is direct here because the BLE entry API
   # (lib/adapters/ble_extension.dart) names KernelClientConnection.
   mcp_client: ^3.0.0
-  brain_kernel: ^0.4.0
+  brain_kernel: ^0.4.2
   universal_ble: ^2.1.0
 
 dev_dependencies:

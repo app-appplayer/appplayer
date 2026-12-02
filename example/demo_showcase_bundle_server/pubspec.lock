@@ -77,18 +77,18 @@ packages:
     dependency: "direct main"
     description:
       name: mcp_bundle
-      sha256: c9d34b1156f6c9d68664f60b997e2aca6131d1365c360de0de65a245c967e84f
+      sha256: "571a390b4918d8f165c450c3f0b84d959b3b0fc513320ec46b00b2c2f4cfbd3c"
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.0"
+    version: "0.4.14"
   mcp_server:
     dependency: "direct main"
     description:
       name: mcp_server
-      sha256: d5b2603a51b524c60753ea9031c52759f80b53dd6606f38ae70305b5eaa28d4d
+      sha256: a98090ccefc85811f91d3a72768b05775ba863b9e40e0cc0ade122077c421d17
       url: "https://pub.dev"
     source: hosted
-    version: "2.0.0"
+    version: "2.2.4"
   meta:
     dependency: transitive
     description:
