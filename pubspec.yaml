@@ -46,7 +46,7 @@ dependencies:
   collection: ^1.19.0
   # Desktop io capability (process + device adapters). dart:io-based, kept out
   # of web builds via the conditional import in lib/adapters/io_capability.dart.
-  mcp_bundle: ^0.4.14
+  mcp_bundle: ^0.4.15
   mcp_io: ^0.2.2
   # io drivers — the wiring in lib/adapters/io_drivers/ is vendored; these
   # are the real published driver packages it imports. process is desktop
