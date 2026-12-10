@@ -1,5 +1,8 @@
-## Unreleased
+## 0.1.8 (15) — Android opens again
 
+- **Android:** the app opens again. The store build of 0.1.8 (14) stopped at
+  start: release shrinking removed the database class the background-work
+  library looks up by name, so it could not start.
 - **Server apps on the desktop:** a server app added with a command name such
   as `dart` now starts when AppPlayer is opened from the Dock or Finder; the
   name is looked up in your terminal's PATH (`appplayer_core` `^0.7.2`).
