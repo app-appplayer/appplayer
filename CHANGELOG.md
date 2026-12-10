@@ -1,3 +1,10 @@
+## Unreleased
+
+- **Server apps on the desktop:** a server app added with a command name such
+  as `dart` now starts when AppPlayer is opened from the Dock or Finder; the
+  name is looked up in your terminal's PATH (`appplayer_core` `^0.7.2`).
+- **README:** release build commands carry `--no-tree-shake-icons`.
+
 ## 0.1.8 (14) — 2026-12-02 — Flutter 3.50.1 and the latest packages
 
 - **Flutter 3.50.1** (Dart 3.14). The macOS universal release build works

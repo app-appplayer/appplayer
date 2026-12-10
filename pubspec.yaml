@@ -12,7 +12,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  appplayer_core: ^0.7.1
+  appplayer_core: ^0.7.2
 
   # UI DSL runtime capability types (§6.13) + the platform powers behind
   # them. Vendored rather than path-consumed (lib/adapters/host_media/):

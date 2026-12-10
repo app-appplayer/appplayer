@@ -54,9 +54,14 @@ Common targets:
 ```bash
 flutter run -d macos
 flutter run -d chrome
-flutter build apk
-flutter build ios --release
+flutter build macos --release --no-tree-shake-icons
+flutter build apk --no-tree-shake-icons
+flutter build ios --release --no-tree-shake-icons
 ```
+
+Release builds need `--no-tree-shake-icons`. Apps describe their screens as
+data, so which icons they show is known only when they run; trimming the icon
+font at build time would remove icons an app may ask for later.
 
 ## Test
 
