@@ -128,7 +128,7 @@
                               "type": "state",
                               "action": "set",
                               "binding": "sysInfo",
-                              "value": "{{response}}"
+                              "value": "{{event}}"
                             },
                             {
                               "type": "state",
@@ -142,7 +142,7 @@
                           "type": "state",
                           "action": "set",
                           "binding": "sysStatus",
-                          "value": "Error: {{error.message}}"
+                          "value": "Error: {{event.message}}"
                         }
                       }
                     }
@@ -258,7 +258,7 @@
                               "type": "state",
                               "action": "set",
                               "binding": "clipReadback",
-                              "value": "{{response.content}}"
+                              "value": "{{event.text}}"
                             },
                             {
                               "type": "state",
@@ -353,13 +353,13 @@
                           "type": "state",
                           "action": "set",
                           "binding": "httpResponse",
-                          "value": "{{response.data}}"
+                          "value": "{{event.data}}"
                         },
                         {
                           "type": "state",
                           "action": "set",
                           "binding": "httpStatus",
-                          "value": "HTTP {{response.status}} {{response.statusText}}"
+                          "value": "HTTP {{event.status}} {{event.statusText}}"
                         }
                       ]
                     },
@@ -367,7 +367,7 @@
                       "type": "state",
                       "action": "set",
                       "binding": "httpStatus",
-                      "value": "Error: {{error.message}}"
+                      "value": "Error: {{event.message}}"
                     }
                   }
                 },
@@ -450,7 +450,7 @@
                           "type": "state",
                           "action": "set",
                           "binding": "pickedFilePath",
-                          "value": "{{response.path}}"
+                          "value": "{{event.path}}"
                         },
                         {
                           "type": "state",
@@ -461,7 +461,7 @@
                         {
                           "type": "client.readFile",
                           "params": {
-                            "path": "{{response.path}}",
+                            "path": "{{event.path}}",
                             "encoding": "utf-8"
                           },
                           "onSuccess": {
@@ -471,13 +471,13 @@
                                 "type": "state",
                                 "action": "set",
                                 "binding": "fileContent",
-                                "value": "{{response.content}}"
+                                "value": "{{event.content}}"
                               },
                               {
                                 "type": "state",
                                 "action": "set",
                                 "binding": "fileStatus",
-                                "value": "Read {{response.size}} bytes"
+                                "value": "Read {{event.size}} bytes"
                               }
                             ]
                           }
@@ -611,7 +611,7 @@
                               "type": "state",
                               "action": "set",
                               "binding": "storageReadback",
-                              "value": "{{response.value}}"
+                              "value": "{{event.value}}"
                             },
                             {
                               "type": "state",
@@ -743,7 +743,7 @@
                       "type": "state",
                       "action": "set",
                       "binding": "notifyStatus",
-                      "value": "Error: {{error.message}}"
+                      "value": "Error: {{event.message}}"
                     }
                   }
                 },

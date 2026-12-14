@@ -610,7 +610,7 @@
               "type": "state",
               "action": "set",
               "binding": "formResult",
-              "value": "{{response.formResult}}"
+              "value": "{{event.formResult}}"
             }
           }
         },

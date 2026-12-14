@@ -86,8 +86,8 @@ Future<void> main() async {
     'description': 'A tour of the pieces an app screen is built from: text, '
         'buttons, lists, input fields and more. Open it and tap around to see '
         'each one.',
-    'icon':
-        'https://flutter.github.io/assets-for-api-docs/assets/widgets/falcon.jpg',
+    // No icon: a third-party sample image is not a product icon. The store
+    // listing carries its own icon; launchers fall back to their default.
     'category': 'developer',
     'publisher': <String, dynamic>{
       'name': 'MakeMind Examples',
@@ -109,7 +109,6 @@ Future<void> main() async {
     'description': appInfo['description'],
     'provider': 'MakeMind',
     'license': 'MIT',
-    'icon': appInfo['icon'],
     'category': appInfo['category'],
     'tags': <String>['showcase', 'reference'],
     'publisher': appInfo['publisher'],
