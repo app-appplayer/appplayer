@@ -81,9 +81,11 @@ Future<void> main() async {
     'id': 'com.makemind.examples.demo_showcase',
     'name': 'UI Showcase',
     'version': (appJson['version'] as String?) ?? '1.0.0',
-    'description':
-        'MCP UI DSL widget showcase — the same content served by '
-            'apps/demo_ui, packaged as a filesystem snapshot under ui/.',
+    // Read by people browsing a launcher or a store, so it says what the app
+    // shows rather than how it was made.
+    'description': 'A tour of the pieces an app screen is built from: text, '
+        'buttons, lists, input fields and more. Open it and tap around to see '
+        'each one.',
     'icon':
         'https://flutter.github.io/assets-for-api-docs/assets/widgets/falcon.jpg',
     'category': 'developer',

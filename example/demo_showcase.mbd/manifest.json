@@ -7,7 +7,7 @@
     "schemaVersion": "1.0.0",
     "type": "application",
     "entryPoint": "ui.app",
-    "description": "MCP UI DSL widget showcase — the same content served by apps/demo_ui, packaged as a filesystem snapshot under ui/.",
+    "description": "A tour of the pieces an app screen is built from: text, buttons, lists, input fields and more. Open it and tap around to see each one.",
     "provider": "MakeMind",
     "license": "MIT",
     "icon": "https://flutter.github.io/assets-for-api-docs/assets/widgets/falcon.jpg",
