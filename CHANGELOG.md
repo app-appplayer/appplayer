@@ -1,5 +1,9 @@
 ## Unreleased
 
+- **Charts and gauges:** apps can use the new measurement charts (`trend`,
+  `linearGauge`, `xyPlot`, `spectrum`) and chart padding, frame, axis label
+  and step options; a small `graph` now draws and x labels no longer overlap
+  (`flutter_mcp_ui_runtime` `^0.9.4`).
 - **App icons and descriptions:** an icon a bundle carries inside itself
   now shows on its tile, dashboard card and info; it used to fall back to
   the default icon. A bundle's own description in the app language shows in
