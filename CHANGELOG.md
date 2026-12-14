@@ -1,5 +1,11 @@
 ## Unreleased
 
+- **App icons and descriptions:** an icon a bundle carries inside itself
+  now shows on its tile, dashboard card and info; it used to fall back to
+  the default icon. A bundle's own description in the app language shows in
+  the info dialog (`appplayer_core` `^0.7.5`). The UI Showcase example
+  carries its own icon and its name and description in Korean, Japanese and
+  Chinese.
 - **Server apps:** an app opened right after it was added keeps its
   connection; the first open of a newly added command-line app used to fail
   until Retry (`appplayer_core` `^0.7.3`).

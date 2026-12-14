@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../models/app_config.dart';
+import 'app_icon_image.dart';
 
 /// Reusable app icon widget for the launcher home grid.
 class AppIconWidget extends StatelessWidget {
@@ -62,11 +63,7 @@ class AppIconWidget extends StatelessWidget {
             ),
             clipBehavior: Clip.antiAlias,
             child: hasNetworkIcon
-                ? Image.network(
-                    app.iconUrl!,
-                    fit: BoxFit.cover,
-                    errorBuilder: (_, __, ___) => _defaultIcon(cs),
-                  )
+                ? appIconImage(app.iconUrl!, fallback: _defaultIcon(cs))
                 : _defaultIcon(cs),
           ),
           const SizedBox(height: 4),

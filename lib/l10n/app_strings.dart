@@ -6,13 +6,17 @@ class S {
 
   static String _lang = 'en';
 
+  /// The active language code (`en`, `ko`, `ja`, `zh`).
+  static String get language => _lang;
+
   /// Call once when locale changes.
   static void setLocale(Locale locale) {
     final code = locale.languageCode;
     _lang = _table.containsKey(code) ? code : 'en';
   }
 
-  static String get(String key) => _table[_lang]?[key] ?? _table['en']?[key] ?? key;
+  static String get(String key) =>
+      _table[_lang]?[key] ?? _table['en']?[key] ?? key;
 
   static const Map<String, Map<String, String>> _table = {
     'en': {
@@ -27,7 +31,8 @@ class S {
       'home.info': 'Info',
       'home.session.close.fail': 'Session close failed (continuing): \${error}',
       'home.bundle.remove.fail': 'Bundle file removal failed: \${error}',
-      'home.server_config.remove.fail': 'Server config removal failed: \${error}',
+      'home.server_config.remove.fail':
+          'Server config removal failed: \${error}',
       'dash.title.default': 'Dashboard',
       'dash.settings': 'Dashboard settings',
       'dash.notfound': 'Dashboard not found',
@@ -45,8 +50,10 @@ class S {
       'form.name.required': 'Name *',
       'form.name.required.error': 'Enter a name',
       'form.add.button': 'Add',
-      'onboarding.intro.body': 'Connect and use apps right away — nothing to install.',
-      'onboarding.guide.body': 'Add an app with [+], tap to connect, long-press to edit.',
+      'onboarding.intro.body':
+          'Connect and use apps right away — nothing to install.',
+      'onboarding.guide.body':
+          'Add an app with [+], tap to connect, long-press to edit.',
       'onboarding.start.body': 'Add your first app now.',
       'menu.edit': 'Edit',
       'menu.logs': 'Logs',
@@ -76,7 +83,8 @@ class S {
       'logs.source.all': 'All sources',
       'settings.title': 'Settings',
       'settings.licenses': 'Open source licenses',
-      'settings.display': 'Display','settings.view_mode': 'View mode',
+      'settings.display': 'Display',
+      'settings.view_mode': 'View mode',
       'settings.language': 'Language',
       'settings.connection': 'Connection',
       'settings.disconnect.all': 'Disconnect all',
@@ -150,10 +158,8 @@ class S {
       'form.trust.description':
           'Controls the scope of client actions this app can run.',
       'form.trust.untrusted': 'Untrusted — all client actions blocked',
-      'form.trust.basic':
-          'Basic — system info, notifications, clipboard read',
-      'form.trust.elevated':
-          'Elevated — + file read, HTTP, clipboard write',
+      'form.trust.basic': 'Basic — system info, notifications, clipboard read',
+      'form.trust.elevated': 'Elevated — + file read, HTTP, clipboard write',
       'form.trust.full': 'Full — + file write, shell exec',
       'form.viewmode.title': 'Pin view for this app',
       'form.viewmode.description':
@@ -248,7 +254,8 @@ class S {
       'logs.source.all': '모든 소스',
       'settings.title': '설정',
       'settings.licenses': '오픈소스 라이선스',
-      'settings.display': '표시','settings.view_mode': '보기 모드',
+      'settings.display': '표시',
+      'settings.view_mode': '보기 모드',
       'settings.language': '언어',
       'settings.connection': '접속',
       'settings.disconnect.all': '모두 종료',
@@ -319,25 +326,21 @@ class S {
       'form.dash.layout.grid': 'Grid',
       'form.dash.layout.card': 'Card',
       'form.trust.title': '신뢰 수준',
-      'form.trust.description':
-          '이 앱이 실행할 수 있는 클라이언트 리소스 범위를 제어합니다',
+      'form.trust.description': '이 앱이 실행할 수 있는 클라이언트 리소스 범위를 제어합니다',
       'form.trust.untrusted': 'Untrusted — 모든 클라이언트 액션 차단',
       'form.trust.basic': 'Basic — 시스템 정보·알림·클립보드 읽기',
       'form.trust.elevated': 'Elevated — + 파일 읽기·HTTP·클립보드 쓰기',
       'form.trust.full': 'Full — + 파일 쓰기·Shell 실행',
       'form.viewmode.title': '이 앱 보기 고정',
-      'form.viewmode.description':
-          '기본(자동) 외 선택 시 전역 설정을 덮어씁니다',
+      'form.viewmode.description': '기본(자동) 외 선택 시 전역 설정을 덮어씁니다',
       'form.viewmode.auto': '기본(자동)',
       'form.viewmode.compact': '컴팩트',
       'form.viewmode.medium': '미디엄',
       'form.viewmode.expanded': '익스팬디드',
       'form.viewmode.large': '라지',
       'renderer.error.notfound': '서버를 찾을 수 없습니다',
-      'renderer.error.connection':
-          '연결할 수 없습니다. 서버 주소와 서버 실행 상태를 확인하세요.',
-      'renderer.error.stdio':
-          '이 기기에서는 STDIO 서버를 쓸 수 없습니다. 편집에서 HTTP로 바꾸세요.',
+      'renderer.error.connection': '연결할 수 없습니다. 서버 주소와 서버 실행 상태를 확인하세요.',
+      'renderer.error.stdio': '이 기기에서는 STDIO 서버를 쓸 수 없습니다. 편집에서 HTTP로 바꾸세요.',
       'renderer.error.generic': '앱을 여는 중 문제가 생겼습니다.',
       'renderer.error.details': '상세',
       'renderer.retry': '재시도',
@@ -410,7 +413,8 @@ class S {
       'menu.delete.fail': '削除失敗: \${error}',
       'settings.title': '設定',
       'settings.licenses': 'オープンソースライセンス',
-      'settings.display': '表示','settings.view_mode': '表示モード',
+      'settings.display': '表示',
+      'settings.view_mode': '表示モード',
       'settings.language': '言語',
       'settings.connection': '接続',
       'settings.disconnect.all': '全接続切断',
@@ -481,27 +485,21 @@ class S {
       'form.dash.layout.grid': 'Grid',
       'form.dash.layout.card': 'Card',
       'form.trust.title': '信頼レベル',
-      'form.trust.description':
-          'このアプリが実行できるクライアントリソースの範囲を制御します',
+      'form.trust.description': 'このアプリが実行できるクライアントリソースの範囲を制御します',
       'form.trust.untrusted': 'Untrusted — 全クライアントアクション遮断',
-      'form.trust.basic':
-          'Basic — システム情報・通知・クリップボード読取',
-      'form.trust.elevated':
-          'Elevated — + ファイル読取・HTTP・クリップボード書込',
+      'form.trust.basic': 'Basic — システム情報・通知・クリップボード読取',
+      'form.trust.elevated': 'Elevated — + ファイル読取・HTTP・クリップボード書込',
       'form.trust.full': 'Full — + ファイル書込・Shell 実行',
       'form.viewmode.title': 'このアプリの表示を固定',
-      'form.viewmode.description':
-          'デフォルト(自動)以外を選択するとグローバル設定を上書きします',
+      'form.viewmode.description': 'デフォルト(自動)以外を選択するとグローバル設定を上書きします',
       'form.viewmode.auto': 'デフォルト(自動)',
       'form.viewmode.compact': 'コンパクト',
       'form.viewmode.medium': 'ミディアム',
       'form.viewmode.expanded': 'エクスパンデッド',
       'form.viewmode.large': 'ラージ',
       'renderer.error.notfound': 'サーバーが見つかりません',
-      'renderer.error.connection':
-          '接続できません。サーバーのアドレスと起動状態を確認してください。',
-      'renderer.error.stdio':
-          'この端末では STDIO サーバーは使えません。編集で HTTP に変更してください。',
+      'renderer.error.connection': '接続できません。サーバーのアドレスと起動状態を確認してください。',
+      'renderer.error.stdio': 'この端末では STDIO サーバーは使えません。編集で HTTP に変更してください。',
       'renderer.error.generic': 'アプリを開く際に問題が発生しました。',
       'renderer.error.details': '詳細',
       'renderer.retry': 'リトライ',
@@ -574,7 +572,8 @@ class S {
       'menu.delete.fail': '删除失败: \${error}',
       'settings.title': '设置',
       'settings.licenses': '开源许可',
-      'settings.display': '显示','settings.view_mode': '视图模式',
+      'settings.display': '显示',
+      'settings.view_mode': '视图模式',
       'settings.language': '语言',
       'settings.connection': '连接',
       'settings.disconnect.all': '断开所有连接',
@@ -647,14 +646,11 @@ class S {
       'form.trust.title': '信任级别',
       'form.trust.description': '控制此应用可执行的客户端资源范围',
       'form.trust.untrusted': 'Untrusted — 阻止所有客户端动作',
-      'form.trust.basic':
-          'Basic — 系统信息·通知·剪贴板读取',
-      'form.trust.elevated':
-          'Elevated — + 文件读取·HTTP·剪贴板写入',
+      'form.trust.basic': 'Basic — 系统信息·通知·剪贴板读取',
+      'form.trust.elevated': 'Elevated — + 文件读取·HTTP·剪贴板写入',
       'form.trust.full': 'Full — + 文件写入·Shell 执行',
       'form.viewmode.title': '为此应用固定视图',
-      'form.viewmode.description':
-          '选择非默认(自动)将覆盖全局设置',
+      'form.viewmode.description': '选择非默认(自动)将覆盖全局设置',
       'form.viewmode.auto': '默认(自动)',
       'form.viewmode.compact': '紧凑',
       'form.viewmode.medium': '中等',

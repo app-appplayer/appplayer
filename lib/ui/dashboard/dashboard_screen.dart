@@ -9,6 +9,7 @@ import '../../l10n/app_strings.dart';
 import '../../models/app_config.dart';
 import '../../utils/trust_level_mapping.dart';
 import '../../widgets/app_metadata_dialog.dart';
+import '../../widgets/app_icon_image.dart';
 import '../app_form/server_config_dialog.dart';
 
 /// MOD-UI-004 — renders a dashboard identified by [dashboardId].
@@ -325,12 +326,12 @@ class DashboardScreenState extends State<DashboardScreen> {
               onTap: () => router.push('/app/$id'),
               onLongPress: (ctx) => _showSlotMenu(ctx, id),
               onOpenApp: (_, route) => router.push(
-                    '/app/$id',
-                    // §4.3.1 carries the page the dashboard asked for. It goes
-                    // as a launch route, not an entry: an in-app open is not
-                    // an arrival from outside (§8.9.1).
-                    extra: route,
-                  ),
+                '/app/$id',
+                // §4.3.1 carries the page the dashboard asked for. It goes
+                // as a launch route, not an entry: an in-app open is not
+                // an arrival from outside (§8.9.1).
+                extra: route,
+              ),
             ),
           ),
         );
@@ -387,7 +388,8 @@ class DashboardScreenState extends State<DashboardScreen> {
           child: Row(children: [
             Icon(Icons.power_settings_new, size: 14, color: cs.onSurface),
             const SizedBox(width: 6),
-            Text(S.get('menu.disconnect'), style: const TextStyle(fontSize: 12)),
+            Text(S.get('menu.disconnect'),
+                style: const TextStyle(fontSize: 12)),
           ]),
         ),
         PopupMenuItem(
@@ -569,10 +571,9 @@ class _IconFallback extends StatelessWidget {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(10),
               child: iconUri != null && iconUri.isNotEmpty
-                  ? Image.network(
+                  ? appIconImage(
                       iconUri,
-                      fit: BoxFit.cover,
-                      errorBuilder: (_, __, ___) =>
+                      fallback:
                           Icon(Icons.apps, color: theme.colorScheme.primary),
                     )
                   : Icon(Icons.apps, color: theme.colorScheme.primary),

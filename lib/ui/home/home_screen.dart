@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../entry/entry_outcome_router.dart';
+import '../../widgets/app_icon_image.dart';
 import '../entry/entry_scan_screen.dart' show entryScanSupported;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -764,11 +765,7 @@ class _AppIcon extends StatelessWidget {
       ),
       clipBehavior: Clip.antiAlias,
       child: hasNetworkIcon
-          ? Image.network(
-              app.iconUrl!,
-              fit: BoxFit.cover,
-              errorBuilder: (_, __, ___) => _defaultIcon(cs),
-            )
+          ? appIconImage(app.iconUrl!, fallback: _defaultIcon(cs))
           : _defaultIcon(cs),
     );
 

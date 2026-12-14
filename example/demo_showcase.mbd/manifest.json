@@ -8,6 +8,21 @@
     "type": "application",
     "entryPoint": "ui.app",
     "description": "A tour of the pieces an app screen is built from: text, buttons, lists, input fields and more. Open it and tap around to see each one.",
+    "icon": "bundle://assets/icon.png",
+    "localization": {
+      "ko": {
+        "name": "UI 쇼케이스",
+        "description": "앱 화면을 이루는 요소를 둘러봅니다: 글자, 버튼, 목록, 입력 칸 등. 열어서 눌러 보며 하나씩 확인해 보세요."
+      },
+      "ja": {
+        "name": "UI ショーケース",
+        "description": "アプリの画面を形づくる部品を一通り見られます: テキスト、ボタン、リスト、入力欄など。開いてタップしながら一つずつ確かめてください。"
+      },
+      "zh": {
+        "name": "UI 展示",
+        "description": "浏览构成应用界面的各个部件：文字、按钮、列表、输入框等。打开后点一点，逐个看看。"
+      }
+    },
     "provider": "MakeMind",
     "license": "MIT",
     "category": "developer",

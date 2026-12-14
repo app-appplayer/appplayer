@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../app/design_tokens.dart';
 import '../l10n/app_strings.dart';
 import '../models/app_config.dart';
+import 'app_icon_image.dart';
 
 /// Shows metadata for a launcher entry — description, version,
 /// publisher, category, screenshots — rendered from the cached
@@ -39,29 +40,32 @@ class AppMetadataDialog extends StatelessWidget {
                   children: <Widget>[
                     if (app.iconUrl != null && app.iconUrl!.isNotEmpty)
                       Padding(
-                        padding:
-                            const EdgeInsets.only(bottom: AppSpacing.base),
+                        padding: const EdgeInsets.only(bottom: AppSpacing.base),
                         child: ClipRRect(
                           borderRadius: BorderRadius.circular(12),
-                          child: Image.network(
+                          child: appIconImage(
                             app.iconUrl!,
                             height: 64,
                             width: 64,
-                            fit: BoxFit.cover,
-                            errorBuilder: (_, __, ___) => const SizedBox(),
+                            fallback: const SizedBox(),
                           ),
                         ),
                       ),
                     if (meta['version'] is String)
-                      _row(S.get('meta.version'), meta['version'] as String, theme),
-                    if (meta['description'] is String)
-                      _row(S.get('meta.description'), meta['description'] as String, theme),
+                      _row(S.get('meta.version'), meta['version'] as String,
+                          theme),
+                    if (localizedMetadataText(meta, 'description', S.language)
+                        case final description?)
+                      _row(S.get('meta.description'), description, theme),
                     if (meta['category'] is String)
-                      _row(S.get('meta.category'), meta['category'] as String, theme),
+                      _row(S.get('meta.category'), meta['category'] as String,
+                          theme),
                     if (meta['publisher'] is String)
-                      _row(S.get('meta.publisher'), meta['publisher'] as String, theme),
+                      _row(S.get('meta.publisher'), meta['publisher'] as String,
+                          theme),
                     if (meta['homepage'] is String)
-                      _row(S.get('meta.homepage'), meta['homepage'] as String, theme),
+                      _row(S.get('meta.homepage'), meta['homepage'] as String,
+                          theme),
                     if (meta['privacyPolicy'] is String)
                       _row(S.get('meta.privacy'),
                           meta['privacyPolicy'] as String, theme),

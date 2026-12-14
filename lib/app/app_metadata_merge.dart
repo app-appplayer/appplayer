@@ -27,6 +27,10 @@ AppConfig mergeAppMetadata(AppConfig existing, AppMetadata m) =>
         if (m.publisher != null) 'publisher': m.publisher,
         if (m.homepage != null) 'homepage': m.homepage,
         if (m.privacyPolicy != null) 'privacyPolicy': m.privacyPolicy,
+        if (m.localization.isNotEmpty)
+          'localization': <String, dynamic>{
+            for (final e in m.localization.entries) e.key: e.value.toJson(),
+          },
         if (m.extra.isNotEmpty) 'extra': m.extra,
       },
     );

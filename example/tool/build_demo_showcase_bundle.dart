@@ -25,6 +25,8 @@ import 'dart:io';
 const _fixturesDir = 'apps/demo_ui/test/fixtures';
 const _outputMbd =
     'os/appplayer/appplayer/dart/example/demo_showcase.mbd';
+const _iconSource =
+    'os/appplayer/appplayer/dart/example/demo_showcase/assets/icon.png';
 
 Future<void> main() async {
   final fixtures = Directory(_fixturesDir);
@@ -86,8 +88,6 @@ Future<void> main() async {
     'description': 'A tour of the pieces an app screen is built from: text, '
         'buttons, lists, input fields and more. Open it and tap around to see '
         'each one.',
-    // No icon: a third-party sample image is not a product icon. The store
-    // listing carries its own icon; launchers fall back to their default.
     'category': 'developer',
     'publisher': <String, dynamic>{
       'name': 'MakeMind Examples',
@@ -99,6 +99,12 @@ Future<void> main() async {
     flush: true,
   );
 
+  // The icon is a file the bundle carries, so it shows without a network
+  // and belongs to the app rather than to a third party.
+  final assetsDir = Directory('${mbdDir.path}/assets');
+  await assetsDir.create(recursive: true);
+  await File(_iconSource).copy('${assetsDir.path}/icon.png');
+
   final manifest = <String, dynamic>{
     'id': appInfo['id'],
     'name': appInfo['name'],
@@ -107,6 +113,26 @@ Future<void> main() async {
     'type': 'application',
     'entryPoint': 'ui.app',
     'description': appInfo['description'],
+    'icon': 'bundle://assets/icon.png',
+    // Name and description in each language a launcher shows; the default
+    // above is the English text.
+    'localization': <String, dynamic>{
+      'ko': <String, String>{
+        'name': 'UI 쇼케이스',
+        'description': '앱 화면을 이루는 요소를 둘러봅니다: 글자, 버튼, 목록, '
+            '입력 칸 등. 열어서 눌러 보며 하나씩 확인해 보세요.',
+      },
+      'ja': <String, String>{
+        'name': 'UI ショーケース',
+        'description': 'アプリの画面を形づくる部品を一通り見られます: テキスト、'
+            'ボタン、リスト、入力欄など。開いてタップしながら一つずつ確かめてください。',
+      },
+      'zh': <String, String>{
+        'name': 'UI 展示',
+        'description': '浏览构成应用界面的各个部件：文字、按钮、列表、输入框等。'
+            '打开后点一点，逐个看看。',
+      },
+    },
     'provider': 'MakeMind',
     'license': 'MIT',
     'category': appInfo['category'],
