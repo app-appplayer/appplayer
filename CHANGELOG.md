@@ -3,6 +3,13 @@
 - **Server apps:** an app opened right after it was added keeps its
   connection; the first open of a newly added command-line app used to fail
   until Retry (`appplayer_core` `^0.7.3`).
+- **Notifications:** on phones, an app's notification appears as a system
+  notification under that app's name; when notification permission is off,
+  the app is told so instead of the notification being lost
+  (`appplayer_core` `^0.7.4`).
+- **App actions:** values an app fills into a notification, a saved value or
+  a copy are filled in before they run; they used to arrive as the literal
+  `{{name}}` (`flutter_mcp_ui_runtime` `^0.9.3`).
 
 ## 0.1.8 (15) — Android opens again
 
