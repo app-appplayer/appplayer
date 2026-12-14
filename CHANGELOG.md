@@ -3,9 +3,11 @@
 - **Server apps:** an app opened right after it was added keeps its
   connection; the first open of a newly added command-line app used to fail
   until Retry (`appplayer_core` `^0.7.3`).
-- **Notifications:** on phones, an app's notification appears as a system
-  notification under that app's name; when notification permission is off,
-  the app is told so instead of the notification being lost
+- **System notifications:** on phones, a notification an app sends to the
+  system (`client.notification`) now appears in the system's notifications
+  under that app's name; it used to be refused as unsupported. When
+  notification permission is off, the app is told so. In-app messages
+  (`notification`, `snackBar`) are unchanged and still show inside the app
   (`appplayer_core` `^0.7.4`).
 - **App actions:** values an app fills into a notification, a saved value or
   a copy are filled in before they run; they used to arrive as the literal
