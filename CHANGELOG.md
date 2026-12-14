@@ -1,3 +1,9 @@
+## Unreleased
+
+- **Server apps:** an app opened right after it was added keeps its
+  connection; the first open of a newly added command-line app used to fail
+  until Retry (`appplayer_core` `^0.7.3`).
+
 ## 0.1.8 (15) — Android opens again
 
 - **Android:** the app opens again. The store build of 0.1.8 (14) stopped at
