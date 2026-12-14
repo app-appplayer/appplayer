@@ -45,10 +45,10 @@ packages:
     dependency: "direct main"
     description:
       name: appplayer_core
-      sha256: "5e90de5f1c88944e5580b3d8934ab30cb5f9166411b7bbb7253e0504098dd762"
+      sha256: d36c4bc08e4721ce9ca54e53502c291c1ae45716658b792c20d3d97d82fba6de
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.3"
+    version: "0.7.4"
   archive:
     dependency: transitive
     description:
@@ -335,10 +335,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_mcp_ui_runtime
-      sha256: "2fe494cc9c3e243e42f566116450456a46861f9678cc74f880bb20fa6a827a52"
+      sha256: d140822f347e5fde0078cd674afcefdab0931ecc9c7fba3a4631f77b709e2597
       url: "https://pub.dev"
     source: hosted
-    version: "0.9.2"
+    version: "0.9.3"
   flutter_plugin_android_lifecycle:
     dependency: transitive
     description:
