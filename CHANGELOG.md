@@ -1,5 +1,14 @@
 ## Unreleased
 
+- **App theme:** an app that sets its own theme keeps it. `light` or
+  `dark`, declared or bound to the app's own setting, wins over the
+  AppPlayer setting; `system`, the default, follows the AppPlayer setting.
+- **Dashboard device tiles keep updating:** a board tile no longer stops
+  receiving values after it is rebuilt, and a failed redraw no longer leaves
+  it on an error.
+- **Screen size:** an app's or page's fixed form factor and its own width
+  breakpoints are honoured (`flutter_mcp_ui_runtime` `^0.9.5`,
+  `appplayer_core` `^0.7.6`).
 - **Charts and gauges:** apps can use the new measurement charts (`trend`,
   `linearGauge`, `xyPlot`, `spectrum`) and chart padding, frame, axis label
   and step options; a small `graph` now draws and x labels no longer overlap
