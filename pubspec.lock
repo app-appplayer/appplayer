@@ -327,18 +327,18 @@ packages:
     dependency: "direct dev"
     description:
       name: flutter_mcp_ui_core
-      sha256: e697f7e392f75d3feaf66e0fabcea6d9ae9d7ceff34e95f9bc8441d21b271831
+      sha256: "506d4dc97af9a65c12550143df49e61a6f627013e10adc77c9690c70594ffd66"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.5"
+    version: "0.7.6"
   flutter_mcp_ui_runtime:
     dependency: "direct main"
     description:
       name: flutter_mcp_ui_runtime
-      sha256: "168bf11afba3f7648cf98baa2e6b37f33e8f3b00fdf2f410b99f454cd5887840"
+      sha256: "15a2d805814e30e435c79bd309f2ef11b926066ce3dcc9b8590cd6dd58b1d1c3"
       url: "https://pub.dev"
     source: hosted
-    version: "0.9.6"
+    version: "0.9.7"
   flutter_plugin_android_lifecycle:
     dependency: transitive
     description:
