@@ -1,4 +1,4 @@
-## Unreleased
+## 0.1.9 (16) — App theme, live device screens, charts and app icons
 
 - **Bundle device screens keep updating after returning to the app:** a
   bundle that shows a device's values keeps updating after leaving the app
