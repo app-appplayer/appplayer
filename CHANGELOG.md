@@ -1,3 +1,14 @@
+## 0.1.9 (17) — Market apps open again, number and PIN fields fixed
+
+- **Market apps open again:** an app from Market that states a minimum
+  AppPlayer version opens; it was refused when opened (`appplayer_core`
+  `^0.7.8`).
+- **Number fields:** a minus sign can be typed, and the value shows the
+  decimal places the app sets (`flutter_mcp_ui_runtime` `^0.9.8`).
+- **PIN fields:** the boxes clear when the app clears the value, and a full
+  PIN is no longer submitted again on every key.
+- **Fonts:** fonts an app bundles are applied.
+
 ## 0.1.9 (16) — App theme, live device screens, charts and app icons
 
 - **Bundle device screens keep updating after returning to the app:** a
