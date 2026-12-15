@@ -1,5 +1,8 @@
 ## Unreleased
 
+- **Bundle device screens keep updating after returning to the app:** a
+  bundle that shows a device's values keeps updating after leaving the app
+  and coming back (`appplayer_core` `^0.7.7`).
 - **App theme:** an app that sets its own theme keeps it. `light` or
   `dark`, declared or bound to the app's own setting, wins over the
   AppPlayer setting; `system`, the default, follows the AppPlayer setting.

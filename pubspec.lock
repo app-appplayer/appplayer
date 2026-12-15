@@ -45,10 +45,10 @@ packages:
     dependency: "direct main"
     description:
       name: appplayer_core
-      sha256: "8de17db7d89c88863dcfc52b4ca2f27962aa26f462348fc8345d89cfdcd97b47"
+      sha256: bbea700a2fa787705cc27764f5332a9962d5a656455832cebc98773cfd745bb6
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.6"
+    version: "0.7.7"
   archive:
     dependency: transitive
     description:
@@ -101,10 +101,10 @@ packages:
     dependency: "direct main"
     description:
       name: brain_kernel
-      sha256: "55743d2fdc1052376ed04f86b4079e46afeaca0cf3ec85b446fcd0870ffad017"
+      sha256: b02249efbc6914bda07e3acbec986cce2bc4a7f3a82a0840b962f46dc1cc536b
       url: "https://pub.dev"
     source: hosted
-    version: "0.4.3"
+    version: "0.4.4"
   characters:
     dependency: transitive
     description:
