@@ -1,3 +1,9 @@
+## 0.1.9 (18) — Apps follow the AppPlayer language
+
+- **Language:** apps open in the language chosen in the AppPlayer settings;
+  they followed only the phone language (`appplayer_core` `^0.7.9`). An app
+  that sets its own language keeps it.
+
 ## 0.1.9 (17) — Market apps open again, number and PIN fields fixed
 
 - **Market apps open again:** an app from Market that states a minimum
