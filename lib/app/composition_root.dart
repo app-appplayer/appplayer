@@ -125,6 +125,12 @@ class CompositionRoot {
       appMetadataSink: metadataSink,
       logger: logger,
       hostBrightness: hostBrightness,
+      // The person's AppPlayer language: served addresses are asked in it,
+      // and an app's own text opens in it when the app carries it. 'auto'
+      // means the device's languages (null).
+      requestLanguage: () => settings.locale.languageCode == 'auto'
+          ? null
+          : settings.locale.toLanguageTag(),
       // UI DSL §6.13 — what this tier can actually perform, from the vendored
       // host_media copy. Declared from what is wired: a document asking for
       // something absent gets `onError`, never a drawing of it working.
