@@ -13,8 +13,6 @@ dependencies:
     sdk: flutter
 
   appplayer_core: ^0.7.11
-  appplayer_workspace:
-    path: ../../../core/appplayer_workspace/dart
 
   # UI DSL runtime capability types (§6.13) + the platform powers behind
   # them. Vendored rather than path-consumed (lib/adapters/host_media/):
