@@ -4,6 +4,10 @@
   they followed only the phone language (`appplayer_core` `^0.7.9`). An app
   that sets its own language keeps it.
 
+## Unreleased
+
+- App info opens with who made the app and version · installed date · size · lowest AppPlayer, and lists the access rights the bundle asks for. Reading and wording are the shared ones in `appplayer_workspace` (app info standard 1F).
+
 ## 0.1.9 (17) — Market apps open again, number and PIN fields fixed
 
 - **Market apps open again:** an app from Market that states a minimum
