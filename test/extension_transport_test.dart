@@ -8,6 +8,7 @@ library;
 import 'dart:io';
 
 import 'package:appplayer_core/appplayer_core.dart';
+import 'package:appplayer/app/app_player_version.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mcp_bridge/mcp_bridge.dart' as br;
 import 'package:mcp_server/mcp_server.dart' as srv;
@@ -61,6 +62,7 @@ void main() {
     await core.initialize(
       storage: _EmptyStorage(),
       bundleInstallRoot: '/tmp/appplayer-ext-transport-test',
+      appPlayerVersion: appPlayerVersion,
     );
     expect(core.isKernelBooted, isTrue);
 

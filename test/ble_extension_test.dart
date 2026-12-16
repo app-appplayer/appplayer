@@ -13,6 +13,7 @@ import 'dart:math' as math;
 
 import 'package:appplayer/adapters/ble_extension.dart';
 import 'package:appplayer/adapters/ble_transport/ble_transport.dart';
+import 'package:appplayer/app/app_player_version.dart';
 import 'package:appplayer_core/appplayer_core.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mcp_server/mcp_server.dart' as srv;
@@ -130,6 +131,7 @@ void main() {
     await core.initialize(
       storage: _EmptyStorage(),
       bundleInstallRoot: '/tmp/appplayer-ble-extension-test',
+      appPlayerVersion: appPlayerVersion,
     );
     expect(core.isKernelBooted, isTrue);
 

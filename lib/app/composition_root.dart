@@ -21,6 +21,7 @@ import '../adapters/shared_prefs_settings_store.dart';
 import '../models/app_config.dart';
 import '../models/apps_list_notifier.dart';
 import 'app_metadata_merge.dart';
+import 'app_player_version.dart';
 import 'app_settings.dart';
 import 'host_brightness.dart';
 
@@ -113,6 +114,7 @@ class CompositionRoot {
     await core.initialize(
       storage: storage,
       bundleInstallRoot: bundleInstallRoot,
+      appPlayerVersion: appPlayerVersion,
       // The kernel's durable key-value store — the js `kb` atom's records live
       // here too — beside the installed bundles rather than inside them, so
       // reinstalling a bundle keeps its state.

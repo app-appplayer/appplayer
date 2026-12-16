@@ -9,6 +9,7 @@ library;
 import 'dart:io';
 
 import 'package:appplayer/adapters/io_capability.dart';
+import 'package:appplayer/app/app_player_version.dart';
 import 'package:appplayer_core/appplayer_core.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -38,6 +39,7 @@ void main() {
       storage: _EmptyStorage(),
       bundleInstallRoot:
           '${Directory.systemTemp.path}${Platform.pathSeparator}appplayer-io-test',
+      appPlayerVersion: appPlayerVersion,
     );
     expect(core.isKernelBooted, isTrue);
 
